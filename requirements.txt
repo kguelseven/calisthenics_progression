@@ -19,7 +19,7 @@ Jinja2==2.10
 Mako==1.0.7
 MarkupSafe==1.1.0
 mysqlclient==1.4.2.post1
-Pillow==5.4.1
+Pillow==13.0.0
 pycodestyle==2.4.0
 pycparser==2.19
 PyJWT==1.7.1
